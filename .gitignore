@@ -3,3 +3,4 @@ reports/
 dist/
 dist-artifact/
 dist-offline/
+__pycache__/
