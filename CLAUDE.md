@@ -30,12 +30,15 @@ frames, Comet Trail, Thunderstrike, Gold Rush). Check before every commit.
 
 ## Working rules
 
-- Math data lives in `math/GoldenFrameCollect.xlsx`; rules in `docs/RULES.md`. Keep both in sync.
+- Math data lives in `math/GoldenFrameCollect.xlsm` (with `.xlsx` as a macro-free copy); rules in `docs/RULES.md`. Keep both in sync.
 - If `math/GoldenFrameCollect.xlsm` exists, it is the math source and holds the
   Excel tool macros (source: `tools/excel/ProtoTools.bas`); the `.xlsx` is kept
   as a copy without macros, with matching math. Edit the `.xlsm` only with a
   tool that keeps the VBA project (e.g. openpyxl with `keep_vba=True`);
   ExcelJS drops macros, so never write the workbook back with ExcelJS.
+- After changing `tools/excel/ProtoTools.bas`, update the `.xlsm` macros with
+  `python3 tools/excel/vba_project.py update math/GoldenFrameCollect.xlsm tools/excel/ProtoTools.bas`
+  (no Excel needed), then `npm run export-config`, since the workbook's hash changes.
 - Every data table in the workbook ends at its first blank row, so it can grow
   or shrink by adding or deleting rows. Keep it that way.
 - The macro **Export Math Config** builds and checks the JSON (and the `.js`

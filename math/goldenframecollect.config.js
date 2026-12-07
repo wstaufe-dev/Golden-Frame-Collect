@@ -1,8 +1,8 @@
 // Golden Frame Collect math, exported from the workbook. Generated: do not edit.
 window.GOLDEN_FRAME_COLLECT_CONFIG = {
   "source": {
-    "file": "GoldenFrameCollect.xlsx",
-    "sha256": "e068ff4675f905bfa65ce3b967953f61c649571874a1468178309e5b6e40f0d2"
+    "file": "GoldenFrameCollect.xlsm",
+    "sha256": "b93d0965cff05239f241e8e68959d0efda9fa4389b90f57eedf55d71ee965f9a"
   },
   "symbols": [
     "M1",

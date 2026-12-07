@@ -197,7 +197,7 @@ Credit values are fixed; weights are set during tuning.
 ## 11. Math targets and results
 
 Results from 100,000,000 simulated rounds (seed 20261207, 4 workers) of the
-math in `math/GoldenFrameCollect.xlsx`. Exact figures are computed from the
+math in `math/GoldenFrameCollect.xlsm` (the same math as the `.xlsx`). Exact figures are computed from the
 reel strips and agree with the simulation.
 
 | | Target | Result |

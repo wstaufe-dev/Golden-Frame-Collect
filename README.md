@@ -8,7 +8,8 @@ The playable game (PixiJS) and the Monte Carlo simulator both call the same
 presentation-free engine, so a reported return can't drift from what the player sees.
 
 ```
-math/GoldenFrameCollect.xlsx           math workbook (source of truth for data)
+math/GoldenFrameCollect.xlsm           math workbook with the Excel tool macros (source of truth for data)
+math/GoldenFrameCollect.xlsx           the same math without macros
 math/goldenframecollect.config.json    raw export of the workbook (generated, committed)
 math/goldenframecollect.config.js      the same data as a script, read by Play Offline.html
 Play Offline.html                      the game in one file; opens by double-click, no Node.js needed
@@ -126,6 +127,14 @@ and **Sim Results** tabs, and saves `math/GoldenFrameCollect.xlsm`. It needs Exc
 "Trust access to the VBA project object model" setting; if that is off, it
 offers to turn it on only while it runs. Run it again after `ProtoTools.bas`
 changes to refresh the macros in the `.xlsm`. Then do step 5 below.
+
+**Without Excel:** `math/GoldenFrameCollect.xlsm` is already in the
+repository with the macros, the Tools tab and its buttons, and the Sim Results
+tab. When `ProtoTools.bas` changes, `python3 tools/excel/vba_project.py update
+math/GoldenFrameCollect.xlsm tools/excel/ProtoTools.bas` puts the new code
+into the workbook without Excel (Python 3, nothing to install). It saves the
+macros as source only, and Excel compiles them the next time it opens the
+workbook.
 
 **By hand:**
 
