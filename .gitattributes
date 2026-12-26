@@ -2,3 +2,8 @@
 *.bat -text
 *.bas -text
 *.ps1 -text
+
+# Built files: GitHub leaves them out of the repository's language count,
+# so it is labelled by its source (TypeScript), not the bundled offline page.
+"Play Offline.html" linguist-generated
+math/*.config.js linguist-generated
